@@ -1,0 +1,31 @@
+
+QUALITY CONTROL STANDARDS - PRODUCT LINE A
+
+INSPECTION FREQUENCY:
+- First piece inspection: Mandatory for every new setup
+- In-process inspection: Every 25 pieces or hourly, whichever comes first
+- Final inspection: 100% visual, 10% dimensional
+
+CRITICAL DIMENSIONS:
+- Outer diameter: 50.00mm ± 0.05mm
+- Inner diameter: 30.00mm ± 0.03mm
+- Length: 100.00mm ± 0.10mm
+- Surface finish: Ra 1.6 maximum
+
+MEASUREMENT TOOLS:
+- Micrometers (0-25mm, 25-50mm ranges)
+- Bore gauges for internal dimensions
+- Surface roughness tester
+- All tools must be calibrated monthly
+
+DEFECT CATEGORIES:
+- Critical: Affects fit, form, or function - Reject immediately
+- Major: Cosmetic issues affecting customer perception - Rework if possible
+- Minor: Does not affect functionality - Document only
+
+NON-CONFORMANCE PROCEDURE:
+1. Tag defective parts with red label
+2. Move to quarantine area
+3. Document in quality system (Form QC-101)
+4. Notify supervisor and quality manager
+5. Initiate corrective action if trend detected

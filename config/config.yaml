@@ -1,0 +1,23 @@
+# Database Connections
+databases:
+  mes_source:
+    type: sqlite
+    path: data/raw/mes_source.db
+    description: "Simulated MES system (source)"
+  
+  warehouse:
+    type: sqlite
+    path: data/warehouse/analytics_warehouse.db
+    description: "Local data warehouse (simulates Snowflake/BigQuery)"
+
+# Data Generation Settings
+data_generation:
+  start_date: "2024-01-01"
+  end_date: "2024-12-31"
+  num_plants: 3
+  num_machines_per_plant: 5
+  
+# Pipeline Settings
+pipeline:
+  batch_size: 1000
+  load_strategy: "incremental"  # full or incremental

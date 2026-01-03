@@ -1,0 +1,26 @@
+
+EQUIPMENT MANUAL - CNC LATHE MODEL L-500
+
+SAFETY PROCEDURES:
+1. Always wear safety glasses when operating the machine
+2. Ensure workpiece is securely clamped before starting
+3. Keep hands away from rotating parts
+4. Emergency stop button is located on the right side of control panel
+
+STARTUP PROCEDURE:
+1. Check hydraulic oil level (minimum 75%)
+2. Power on main control panel
+3. Run machine warm-up cycle for 10 minutes
+4. Verify spindle rotation in both directions
+5. Check coolant flow
+
+COMMON ISSUES:
+- Vibration during operation: Check tool holder tightness, inspect bearings
+- Inconsistent dimensions: Calibrate tool offsets, check for thermal expansion
+- Hydraulic pressure low: Check oil level, inspect pump, replace filters
+
+MAINTENANCE SCHEDULE:
+- Daily: Clean machine, check coolant level
+- Weekly: Lubricate guide ways, check hydraulic pressure
+- Monthly: Replace coolant, inspect belts and bearings
+- Quarterly: Full calibration, replace hydraulic filters

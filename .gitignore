@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.Python
+
+# Database files (regenerate with scripts)
+data/raw/*.db
+data/warehouse/*.db
+
+# Embeddings (regenerate with scripts)
+data/embeddings/*.pkl
+
+# Environment
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.DS_Store
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Internal docs (not for public)
+CONTEXT.md
+OWNERSHIP.md

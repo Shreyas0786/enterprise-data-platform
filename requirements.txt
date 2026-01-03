@@ -1,0 +1,21 @@
+# Core data processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Database
+sqlalchemy==2.0.23
+
+# Configuration
+pyyaml==6.0.1
+
+# Data quality
+great-expectations==0.18.8
+
+# Utilities
+python-dotenv==1.0.0
+
+#RAG Components
+sentence-transformers==2.2.2
+chromadb==0.4.22
+pypdf==3.17.4
+langchain==0.1.0
