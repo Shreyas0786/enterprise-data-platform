@@ -5,7 +5,7 @@ End-to-end cloud data platform for manufacturing analytics with RAG-based knowle
 ## Architecture
 
 ### Data Warehouse
-![Data Warehouse Architecture](docs/Data_Warehouse_Arch.png)
+![Data Warehouse Architecture](docs/data_warehouse_arch.png)
 
 **Features:**
 - Dimensional modeling (star schema)
@@ -13,7 +13,7 @@ End-to-end cloud data platform for manufacturing analytics with RAG-based knowle
 - Production analytics across 3 manufacturing plants
 
 ### RAG Pipeline
-![RAG Pipeline Architecture](docs/RAG_Pipeline_Arch.png)
+![RAG Pipeline Architecture](docs/rag_pipeline_arch.png)
 
 **Features:**
 - Local embeddings (sentence-transformers)
@@ -82,15 +82,15 @@ python3 rag_query.py
 
 ## Key Metrics
 
-**Phase 1:**
+### Foundation & Production Analytics
 - 100 production orders processed
 - 3 plants, 95 products
 - 100% data quality validation pass rate
 
-**Phase 3:**
+### GenAI Knowledge Retrieval (RAG)
 - 3 engineering documents indexed
 - 384-dimensional embeddings
-- <100ms search latency
+- <100ms semantic search latency
 
 ## Design Decisions
 
